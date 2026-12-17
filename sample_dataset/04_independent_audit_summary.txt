@@ -1,0 +1,16 @@
+[SYNTHETIC ACADEMIC TEST DATA - FOR DEMONSTRATION ONLY]
+Document Title: Independent Renewable Energy Audit Summary (Q1 2025)
+Auditing Body: Meridian Energy Verification Council
+
+1. Audit Scope & Key Findings
+Meridian Energy Verification Council reviewed public filings and field measurements for Helios Solar Corp, Apex Grid Labs, and VoltCore Storage Systems between January 2024 and February 2025.
+
+2. Corroborated Facts
+- The Nevada Solar Corridor project delivers 850 MW of clean grid capacity, matching operational dispatch logs from both 2024 and 2025.
+- Dr. Elena Vance serves as Chief Grid Architect at Apex Grid Labs and co-authored the regional stability protocol.
+- VoltCore Storage Systems achieved 91.5% round-trip battery efficiency in Tucson, Arizona.
+
+3. Disputed & Single-Source Claims Flagged for Review
+- Corporate registry ambiguity: Helios Solar Corp founding year is cited as 2010 in company marketing materials, whereas state tax filings reference 2012.
+- Efficiency discrepancy: Field audits measured 21.4% peak conversion efficiency for Helios Series-X panels, conflicting with the 24.8% figure reported in corporate whitepapers.
+- Project Aurora received a $42 million research grant in March 2024, though no secondary audit document has independently confirmed this disbursement.
